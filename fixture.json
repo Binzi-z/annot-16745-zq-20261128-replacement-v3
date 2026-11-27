@@ -1,0 +1,31 @@
+[
+  "16745",
+  {
+    "serial": [
+      6,
+      7,
+      0,
+      1
+    ],
+    "period": 8,
+    "absolute": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "sharedChecks": [
+      {
+        "moduli": [
+          8,
+          16
+        ],
+        "residues": [
+          7,
+          0
+        ],
+        "consistent": false
+      }
+    ]
+  }
+]
